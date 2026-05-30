@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
@@ -7,7 +8,9 @@
     <!-- Fonts & basic styling reset -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+        rel="stylesheet">
     <style>
         * {
             margin: 0;
@@ -65,7 +68,7 @@
             height: 44px;
             border-radius: 32% 68% 70% 30% / 44% 38% 62% 56%;
             display: inline-block;
-            box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
         }
 
         .logo span {
@@ -202,7 +205,7 @@
 
         .orchid-illustration {
             max-width: 320px;
-            filter: drop-shadow(0 20px 25px -10px rgba(0,0,0,0.1));
+            filter: drop-shadow(0 20px 25px -10px rgba(0, 0, 0, 0.1));
         }
 
         /* seções gerais */
@@ -238,7 +241,7 @@
             background: var(--cream);
             padding: 2rem 1.8rem;
             border-radius: 32px;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
             transition: all 0.25s ease;
             border: 1px solid rgba(201, 182, 214, 0.3);
         }
@@ -294,9 +297,17 @@
             background: #7a6a5c;
         }
 
-        .dot.red { background: #c17a6b; }
-        .dot.yellow { background: #e0b05e; }
-        .dot.green { background: #8aa47e; }
+        .dot.red {
+            background: #c17a6b;
+        }
+
+        .dot.yellow {
+            background: #e0b05e;
+        }
+
+        .dot.green {
+            background: #8aa47e;
+        }
 
         .git-command {
             background: #1f1b16;
@@ -336,176 +347,207 @@
         }
 
         @media (max-width: 780px) {
-            .hero h1 { font-size: 2.5rem; }
-            .container { padding: 0 1.5rem; }
-            .navbar { flex-direction: column; gap: 1rem; }
-            .nav-links { flex-wrap: wrap; justify-content: center; }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .container {
+                padding: 0 1.5rem;
+            }
+
+            .navbar {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
         }
     </style>
 </head>
+
 <body>
 
-<div class="container">
-    <nav class="navbar">
-        <div class="logo">
-            <div class="logo-icon"></div>
-            <span>Orchid‑Git</span>
-        </div>
-        <div class="nav-links">
-            <a href="#">Recursos</a>
-            <a href="#">Docs</a>
-            <a href="#">Comunidade</a>
-            <a href="#" class="btn-outline">GitHub</a>
-        </div>
-    </nav>
-
-    <main>
-        <!-- Hero -->
-        <div class="hero">
-            <div class="hero-content">
-                <div class="badge">✨ lançamento 2025 · open source</div>
-                <h1>Versionamento com<br> <i>força & suavidade</i></h1>
-                <p>Orchid-Git nasceu da necessidade de unir o poder do controle de versão distribuído à fluidez e beleza de uma experiência colaborativa. Ramifique, floresça e entregue código com confiança.</p>
-                <div class="cta-group">
-                    <a href="#" class="btn-primary">Começar agora →</a>
-                    <a href="#" class="btn-secondary">Ver no GitHub</a>
-                </div>
-                <p style="font-size: 0.85rem; margin-top: 1.5rem;">⭐ 2.4k stars · MIT license · v1.2.0</p>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span>Orchid‑Git</span>
             </div>
-            <div class="hero-graphic">
-                <svg class="orchid-illustration" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M140 50 L160 100 L200 110 L170 140 L180 190 L140 165 L100 190 L110 140 L80 110 L120 100 L140 50Z" fill="#C9B6D6" stroke="#9B7BB5" stroke-width="2"/>
-                    <path d="M140 50 L160 100 L200 110 L170 140 L180 190 L140 165 L100 190 L110 140 L80 110 L120 100 L140 50Z" fill="url(#gradOrchid)" opacity="0.9"/>
-                    <circle cx="140" cy="120" r="15" fill="#EAD5A3"/>
-                    <path d="M122 200 L140 230 L158 200" stroke="#9B7BB5" stroke-width="3" fill="none"/>
-                    <defs>
-                        <linearGradient id="gradOrchid" x1="80" y1="80" x2="200" y2="200" gradientUnits="userSpaceOnUse">
-                            <stop stop-color="#E4D5E7"/>
-                            <stop offset="1" stop-color="#C49A6C"/>
-                        </linearGradient>
-                    </defs>
-                </svg>
+            <div class="nav-links">
+                <a href="#">Recursos</a>
+                <a href="#">Docs</a>
+                <a href="#">Comunidade</a>
+                <a href="#" class="btn-outline">GitHub</a>
             </div>
-        </div>
+        </nav>
 
-        <!-- Features -->
-        <section>
-            <h2 class="section-title">Cultivado para equipes modernas</h2>
-            <div class="section-sub">Orchid‑Git combina o melhor ecossistema Git com uma interface simbólica e extensões inteligentes</div>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">🌿</div>
-                    <h3>Branching fluido</h3>
-                    <p>Criação e mesclagem de ramificações com sugestões semânticas e detecção de conflitos assistida.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📦</div>
-                    <h3>Orchid Storage</h3>
-                    <p>Compactação delta de última geração, reduzindo repositórios grandes em até 38% sem perda de histórico.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🔐</div>
-                    <h3>Assinatura floral</h3>
-                    <p>Commits assinados com curvas elípticas e verificação por chaves inspiradas em simetria de pétalas.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🧠</div>
-                    <h3>Git AI assist</h3>
-                    <p>Sugestões de mensagens de commit, auto-resolução de conflitos com contexto do projeto.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Workflow interativo / código -->
-        <section>
-            <div class="workflow-demo">
-                <div class="demo-header">
-                    <div class="dots">
-                        <div class="dot red"></div>
-                        <div class="dot yellow"></div>
-                        <div class="dot green"></div>
+        <main>
+            <!-- Hero -->
+            <div class="hero">
+                <div class="hero-content">
+                    <div class="badge">✨ lançamento 2025 · open source</div>
+                    <h1>Versionamento com<br> <i>força & suavidade</i></h1>
+                    <p>Orchid-Git nasceu da necessidade de unir o poder do controle de versão distribuído à fluidez e
+                        beleza de uma experiência colaborativa. Ramifique, floresça e entregue código com confiança.</p>
+                    <div class="cta-group">
+                        <a href="#" class="btn-primary">Começar agora →</a>
+                        <a href="#" class="btn-secondary">Ver no GitHub</a>
                     </div>
-                    <span style="font-size: 0.8rem;">terminal · orch 🌸</span>
+                    <p style="font-size: 0.85rem; margin-top: 1.5rem;">⭐ 2.4k stars · MIT license · v1.2.0</p>
                 </div>
-                <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between;">
-                    <div style="flex:1">
-                        <p style="font-weight: 500; margin-bottom: 0.25rem;">✨ Inicie seu projeto Orchid</p>
-                        <div class="git-command">$ orchid init meu-projeto --template=node</div>
-                        <div class="git-command">$ git add . && orchid commit -m "primeiras pétalas"</div>
-                        <div class="git-command">$ orchid branch feature/perfumaria</div>
-                        <div class="orchid-note" style="margin-top: 1rem;">
-                            ⚡️ "Commit registrado com hash #8f2d3a · assinatura floral verificada"
+                <div class="hero-graphic">
+                    <svg class="orchid-illustration" viewBox="0 0 280 280" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M140 50 L160 100 L200 110 L170 140 L180 190 L140 165 L100 190 L110 140 L80 110 L120 100 L140 50Z"
+                            fill="#C9B6D6" stroke="#9B7BB5" stroke-width="2" />
+                        <path
+                            d="M140 50 L160 100 L200 110 L170 140 L180 190 L140 165 L100 190 L110 140 L80 110 L120 100 L140 50Z"
+                            fill="url(#gradOrchid)" opacity="0.9" />
+                        <circle cx="140" cy="120" r="15" fill="#EAD5A3" />
+                        <path d="M122 200 L140 230 L158 200" stroke="#9B7BB5" stroke-width="3" fill="none" />
+                        <defs>
+                            <linearGradient id="gradOrchid" x1="80" y1="80" x2="200" y2="200"
+                                gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#E4D5E7" />
+                                <stop offset="1" stop-color="#C49A6C" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Features -->
+            <section>
+                <h2 class="section-title">Cultivado para equipes modernas</h2>
+                <div class="section-sub">Orchid‑Git combina o melhor ecossistema Git com uma interface simbólica e
+                    extensões inteligentes</div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌿</div>
+                        <h3>Branching fluido</h3>
+                        <p>Criação e mesclagem de ramificações com sugestões semânticas e detecção de conflitos
+                            assistida.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📦</div>
+                        <h3>Orchid Storage</h3>
+                        <p>Compactação delta de última geração, reduzindo repositórios grandes em até 38% sem perda de
+                            histórico.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🧠</div>
+                        <h3>Git semântico (f1)</h3>
+                        <p>Entenda o PROPÓSITO de cada commit com análise contextual e tagging automática por intenção.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔐</div>
+                        <h3>Assinatura floral</h3>
+                        <p>Commits assinados com curvas elípticas e verificação por chaves inspiradas em simetria de
+                            pétalas.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Workflow interativo / código -->
+            <section>
+                <div class="workflow-demo">
+                    <div class="demo-header">
+                        <div class="dots">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                        </div>
+                        <span style="font-size: 0.8rem;">terminal · orch 🌸</span>
+                    </div>
+                    <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between;">
+                        <div style="flex:1">
+                            <p style="font-weight: 500; margin-bottom: 0.25rem;">✨ Inicie seu projeto Orchid</p>
+                            <div class="git-command">$ orchid init meu-projeto --template=node</div>
+                            <div class="git-command">$ git add . && orchid commit -m "primeiras pétalas"</div>
+                            <div class="git-command">$ orchid branch feature/perfumaria</div>
+                            <div class="orchid-note" style="margin-top: 1rem;">
+                                ⚡️ "Commit registrado com hash #8f2d3a · assinatura floral verificada"
+                            </div>
+                        </div>
+                        <div style="flex:1">
+                            <p style="font-weight: 500; margin-bottom: 0.25rem;">🍃 Integração contínua</p>
+                            <div class="git-command">$ orchid push origin main --with-hooks</div>
+                            <div class="git-command">$ orchid pr --draft --reviewer=team</div>
+                            <div class="orchid-note" style="margin-top: 1rem;">
+                                🌱 Pull request #42 — auto-label: 'orchid-review' & 'floral-tests passaram'
+                            </div>
                         </div>
                     </div>
-                    <div style="flex:1">
-                        <p style="font-weight: 500; margin-bottom: 0.25rem;">🍃 Integração contínua</p>
-                        <div class="git-command">$ orchid push origin main --with-hooks</div>
-                        <div class="git-command">$ orchid pr --draft --reviewer=team</div>
-                        <div class="orchid-note" style="margin-top: 1rem;">
-                            🌱 Pull request #42 — auto-label: 'orchid-review' & 'floral-tests passaram'
-                        </div>
+                </div>
+            </section>
+
+            <!-- Por que Orchid-Git? -->
+            <div style="display: flex; flex-wrap: wrap; gap: 3rem; align-items: center; margin: 2rem 0 4rem;">
+                <div style="flex: 1; min-width: 240px;">
+                    <h3 style="font-size: 1.8rem; font-weight: 600; margin-bottom: 1rem;">Mais que um wrapper Git</h3>
+                    <p style="color: #5a4e42;">Orchid-Git nasceu como uma ferramenta CLI que estende as capacidades
+                        nativas do Git, adicionando workflows opinativos para design de branches, hooks inteligentes e
+                        um sistema de mensagens temáticas que torna a colaboração mais expressiva. Tudo isso sem abrir
+                        mão da compatibilidade total com repositórios Git existentes.</p>
+                    <ul style="margin-top: 1.5rem; list-style: none;">
+                        <li style="margin: 0.6rem 0;">✓ 100% compatível com Git vanilla</li>
+                        <li style="margin: 0.6rem 0;">✓ Interface visual baseada em texto + modo TUI</li>
+                        <li style="margin: 0.6rem 0;">✓ Orchid Hooks (pré-commit com análise de estilo)</li>
+                        <li style="margin: 0.6rem 0;">✓ Dashboard "Jardim" para métricas de repositório</li>
+                    </ul>
+                </div>
+                <div style="flex: 1; background: #E4D5E733; padding: 2rem; border-radius: 36px;">
+                    <div style="font-weight: 600;">📈 utilizado por mais de 800 desenvolvedores</div>
+                    <div style="font-size: 2rem; font-weight: 700; margin: 1rem 0;">"Floresça seu código"</div>
+                    <div>— testemunho de Helena Moraes, maintainer do Orchid‑Git</div>
+                    <hr style="margin: 1rem 0; border-color: #c9b6d6;">
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <span>🏷️ #opensource</span>
+                        <span>⚡ 2x mais rápido em repositórios monorepo</span>
                     </div>
                 </div>
             </div>
-        </section>
 
-        <!-- Por que Orchid-Git? -->
-        <div style="display: flex; flex-wrap: wrap; gap: 3rem; align-items: center; margin: 2rem 0 4rem;">
-            <div style="flex: 1; min-width: 240px;">
-                <h3 style="font-size: 1.8rem; font-weight: 600; margin-bottom: 1rem;">Mais que um wrapper Git</h3>
-                <p style="color: #5a4e42;">Orchid-Git nasceu como uma ferramenta CLI que estende as capacidades nativas do Git, adicionando workflows opinativos para design de branches, hooks inteligentes e um sistema de mensagens temáticas que torna a colaboração mais expressiva. Tudo isso sem abrir mão da compatibilidade total com repositórios Git existentes.</p>
-                <ul style="margin-top: 1.5rem; list-style: none;">
-                    <li style="margin: 0.6rem 0;">✓ 100% compatível com Git vanilla</li>
-                    <li style="margin: 0.6rem 0;">✓ Interface visual baseada em texto + modo TUI</li>
-                    <li style="margin: 0.6rem 0;">✓ Orchid Hooks (pré-commit com análise de estilo)</li>
-                    <li style="margin: 0.6rem 0;">✓ Dashboard "Jardim" para métricas de repositório</li>
-                </ul>
-            </div>
-            <div style="flex: 1; background: #E4D5E733; padding: 2rem; border-radius: 36px;">
-                <div style="font-weight: 600;">📈 utilizado por mais de 800 desenvolvedores</div>
-                <div style="font-size: 2rem; font-weight: 700; margin: 1rem 0;">"Floresça seu código"</div>
-                <div>— testemunho de Helena Moraes, maintainer do Orchid‑Git</div>
-                <hr style="margin: 1rem 0; border-color: #c9b6d6;">
-                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-                    <span>🏷️ #opensource</span>
-                    <span>⚡ 2x mais rápido em repositórios monorepo</span>
+            <!-- CTA final -->
+            <div class="cta-section">
+                <h2 style="font-size: 2rem;">Pronto para cultivar seu versionamento?</h2>
+                <p style="margin: 1rem auto; max-width: 500px;">Instale Orchid-Git com um comando e transforme a maneira
+                    como seu time colabora.</p>
+                <div class="cta-group" style="justify-content: center;">
+                    <a href="#" class="btn-primary">npm install -g orchid-git</a>
+                    <a href="#" class="btn-secondary">brew install orchid/tap/orchid-git</a>
                 </div>
+                <p style="margin-top: 2rem; font-size: 0.8rem;">🐚 Disponível para Linux, macOS e Windows (WSL)</p>
             </div>
-        </div>
+        </main>
 
-        <!-- CTA final -->
-        <div class="cta-section">
-            <h2 style="font-size: 2rem;">Pronto para cultivar seu versionamento?</h2>
-            <p style="margin: 1rem auto; max-width: 500px;">Instale Orchid-Git com um comando e transforme a maneira como seu time colabora.</p>
-            <div class="cta-group" style="justify-content: center;">
-                <a href="#" class="btn-primary">npm install -g orchid-git</a>
-                <a href="#" class="btn-secondary">brew install orchid/tap/orchid-git</a>
+        <footer>
+            <div>© 2025 Orchid-Git · projeto aberto sob MIT · cultivado com 🌸</div>
+            <div style="display: flex; gap: 1.5rem;">
+                <a href="#" style="color: #7c6b5b; text-decoration: none;">Documentação</a>
+                <a href="#" style="color: #7c6b5b; text-decoration: none;">Código de conduta</a>
+                <a href="#" style="color: #7c6b5b; text-decoration: none;">GitHub</a>
             </div>
-            <p style="margin-top: 2rem; font-size: 0.8rem;">🐚 Disponível para Linux, macOS e Windows (WSL)</p>
-        </div>
-    </main>
+        </footer>
+    </div>
 
-    <footer>
-        <div>© 2025 Orchid-Git · projeto aberto sob MIT · cultivado com 🌸</div>
-        <div style="display: flex; gap: 1.5rem;">
-            <a href="#" style="color: #7c6b5b; text-decoration: none;">Documentação</a>
-            <a href="#" style="color: #7c6b5b; text-decoration: none;">Código de conduta</a>
-            <a href="#" style="color: #7c6b5b; text-decoration: none;">GitHub</a>
-        </div>
-    </footer>
-</div>
-
-<!-- pequeno efeito de smooth -->
-<script>
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-            const href = this.getAttribute('href');
-            if(href !== "#" && href !== "") {
-                e.preventDefault();
-                document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
-            }
+    <!-- pequeno efeito de smooth -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== "#" && href !== "") {
+                    e.preventDefault();
+                    document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
         });
-    });
-</script>
+    </script>
 </body>
+
 </html>
